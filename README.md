@@ -1,4 +1,4 @@
-# LogoMaker5000 🎨
+# LogoMaker5000
 
 [![Continuous Integration](https://github.com/kedster/logomaker5000/actions/workflows/ci.yml/badge.svg)](https://github.com/kedster/logomaker5000/actions/workflows/ci.yml)
 
@@ -10,33 +10,33 @@ Make a basic logo in your browser. Start with a template, change the text and co
 
 Open `index.html` in a browser, select **Tech**, and enter a name. The preview updates as you edit. Choose **Download SVG** to save the result. The templates, preview, and SVG export work without an OpenAI key.
 
-## ✨ Features
+## Features
 
-### 🎯 Design Templates
+### Design Templates
 - **Modern**: Clean circular designs with gradient backgrounds
 - **Minimal**: Simple geometric shapes with clean lines  
 - **Tech**: Angular polygonal designs perfect for technology brands
 - **Creative**: Dynamic elliptical shapes with artistic flair
 
-### 🤖 AI-Powered Enhancement
+### AI-Powered Enhancement
 - Integration with OpenAI GPT-4 for intelligent logo suggestions
 - Describe your business and get tailored design recommendations
 - Automatic color palette and typography suggestions based on industry context
 - Professional design insights and reasoning for each suggestion
 
-### 🎨 Customization Options
+### Customization Options
 - **6 Shape Types**: Circle, Square, Triangle, Diamond, Hexagon, Star
 - **Typography Control**: Font family, weight, and size adjustment
 - **Color Management**: Full control over shape, text, and background colors
 - **Size & Positioning**: Adjustable shape size and text positioning
 - **Real-time Preview**: See changes instantly as you design
 
-### 📤 Export Capabilities
+### Export Capabilities
 - **SVG Export**: Vector format for scalable, professional use
 - **PNG Export**: Raster format for immediate use in documents and web
 - **CSS Export**: Copy logo styles directly for web development
 
-## 🎯 Use Cases
+## Use Cases
 
 - **Startups & Small Businesses**: Quick professional logo creation without design expertise
 - **Web Developers**: Generate logos with exportable CSS for immediate implementation
@@ -44,11 +44,11 @@ Open `index.html` in a browser, select **Tech**, and enter a name. The preview u
 - **Freelancers**: Client logo mockups and design exploration
 - **Students & Educators**: Learning tool for design principles and brand development
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 Before setting up LogoMaker5000, ensure you have:
-- A modern web browser (see [Requirements](#-requirements) for compatibility)
+- A modern web browser (see [Requirements](#requirements) for compatibility)
 - Python 3.6+ installed (check with `python3 --version`)
 - Git installed (check with `git --version`)
 - Text editor or IDE for code modifications (optional)
@@ -106,27 +106,27 @@ php -S localhost:8000
 
 #### 1. Basic Functionality Test
 1. **Template Selection**: Click different template options (Modern, Minimal, Tech, Creative)
-   - ✅ Each template should change the logo design instantly
-   - ✅ Controls should update to match template settings
+   - Each template should change the logo design instantly
+   - Controls should update to match template settings
 
 2. **Shape Customization**: Test all 6 shape types
-   - ✅ Circle, Square, Triangle, Diamond, Hexagon, Star
-   - ✅ Shape should render correctly in preview
+   - Circle, Square, Triangle, Diamond, Hexagon, Star
+   - Shape should render correctly in preview
 
 3. **Text Customization**: 
-   - ✅ Change company name - text should update in real-time
-   - ✅ Test font family dropdown - fonts should apply immediately
-   - ✅ Adjust font weight and size - changes should be visible
+   - Change company name - text should update in real-time
+   - Test font family dropdown - fonts should apply immediately
+   - Adjust font weight and size - changes should be visible
 
 4. **Color Customization**:
-   - ✅ Change shape color using color picker
-   - ✅ Change text color using color picker  
-   - ✅ Change background color using color picker
+   - Change shape color using color picker
+   - Change text color using color picker  
+   - Change background color using color picker
 
 5. **Export Functionality**:
-   - ✅ **Download SVG**: Should download vector file
-   - ✅ **Download PNG**: Should download raster image (800x800px)
-   - ✅ **Copy CSS**: Should copy logo CSS to clipboard
+   - **Download SVG**: Should download vector file
+   - **Download PNG**: Should download raster image (800x800px)
+   - **Copy CSS**: Should copy logo CSS to clipboard
 
 #### 2. AI Enhancement Testing (Optional)
 **Prerequisites**: Valid OpenAI API key required
@@ -138,25 +138,25 @@ php -S localhost:8000
    ```
 
 2. **Test AI Enhancement**:
-   - ✅ Enter business description (e.g., "Tech startup focused on AI solutions")
-   - ✅ Add valid OpenAI API key
-   - ✅ Click "✨ AI Enhance Logo" button
-   - ✅ Wait for 3-5 seconds for AI suggestions
-   - ✅ Review suggestions and click to apply
-   - ✅ Verify logo updates with AI recommendations
+   - Enter business description (e.g., "Tech startup focused on AI solutions")
+   - Add valid OpenAI API key
+   - Click "AI Enhance Logo" button
+   - Wait for 3-5 seconds for AI suggestions
+   - Review suggestions and click to apply
+   - Verify logo updates with AI recommendations
 
 #### 3. Responsive Design Testing
-- ✅ **Desktop** (1200px+): Full sidebar visible
-- ✅ **Tablet** (768px-1199px): Sidebar should be collapsible
-- ✅ **Mobile** (< 768px): Sidebar should collapse by default
-- ✅ **Mobile Controls**: "☰ Controls" button should toggle sidebar
+- **Desktop** (1200px+): Full sidebar visible
+- **Tablet** (768px-1199px): Sidebar should be collapsible
+- **Mobile** (< 768px): Sidebar should collapse by default
+- **Mobile Controls**: "☰ Controls" button should toggle sidebar
 
 #### 4. Browser Compatibility Testing
 Test in multiple browsers to ensure consistent behavior:
-- ✅ **Chrome/Chromium** (latest)
-- ✅ **Firefox** (latest)  
-- ✅ **Safari** (latest)
-- ✅ **Edge** (latest)
+- **Chrome/Chromium** (latest)
+- **Firefox** (latest)  
+- **Safari** (latest)
+- **Edge** (latest)
 
 ### Troubleshooting
 
@@ -197,13 +197,13 @@ python3 --version  # Should show Python 3.6+
 
 ```
 
-## 💡 How It Works
+## How It Works
 
 LogoMaker5000 uses pure HTML5, CSS3, and JavaScript to provide a responsive design interface. The AI enhancement feature leverages OpenAI's GPT-4 model to analyze your business context and current logo design, providing specific improvement suggestions with professional reasoning.
 
 All processing happens client-side except for AI enhancement, making it fast, secure, and privacy-friendly for basic logo creation.
 
-## 🔧 Development Workflow
+## Development Workflow
 
 ### Project Structure
 ```
@@ -340,7 +340,7 @@ console.timeEnd('logo-update');
 - **No User-generated Content**: All inputs are sanitized for SVG/DOM injection
 - **HTTPS Recommended**: Especially when using AI features
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 
 ### Core Technologies
@@ -374,7 +374,7 @@ console.timeEnd('logo-update');
 | **Git** | Any recent version | Version control | Collaboration, history tracking, branching |
 
 
-## 📋 Requirements
+## Requirements
 
 ### System Requirements
 - **Operating System**: Windows, macOS, Linux, or any OS with a modern web browser
@@ -394,7 +394,7 @@ console.timeEnd('logo-update');
 - **Active internet connection** for API requests
 - **Valid OpenAI account with available credits**
 
-## 🎨 Design Philosophy
+## Design Philosophy
 
 LogoMaker5000 focuses on accessibility and ease of use while maintaining professional output quality. The interface prioritizes:
 - **Simplicity**: Minimal learning curve for new users
